@@ -1,5 +1,7 @@
 ---
 publish: true
+created: 2026-11-27T17:53:35.467Z
+modified: 2026-11-28T20:13:51.560Z
 ---
 
 # 01 - AntColonies (Ant, Cell, CellGrid)
