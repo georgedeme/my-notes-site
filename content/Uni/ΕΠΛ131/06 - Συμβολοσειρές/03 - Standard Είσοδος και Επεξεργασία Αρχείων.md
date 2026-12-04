@@ -1,7 +1,5 @@
 ---
 publish: true
-created: 2026-10-14T18:13:58.492Z
-modified: 2026-10-18T14:20:33.950Z
 ---
 
 # 03 - Standard Είσοδος και Επεξεργασία Αρχείων
@@ -70,7 +68,7 @@ modified: 2026-10-18T14:20:33.950Z
 | `java CountLines` | πληκτρολόγιο (τέλος: Ctrl+D ή Ctrl+Z, Enter) | οθόνη |
 | `java CountLines < CountLines.java` | το αρχείο | οθόνη |
 | `java CountLines < in.txt > out.txt` | `in.txt` | το αρχείο `out.txt` (σβήνει ό,τι είχε) |
-| `java A \| java B` | `B`: η έξοδος του `A` | οθόνη |
+| <code>java A | java B</code> | `B`: η έξοδος του `A` | οθόνη |
 | `java GeneFind ATG TAG < genome.txt` | το αρχείο | οθόνη · **`args`** = `{"ATG", "TAG"}` |
 
 > [!tip] Ορίσματα γραμμής εντολής ≠ standard είσοδος
