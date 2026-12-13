@@ -1,8 +1,10 @@
 ---
+publish: true
+created: 2026-11-09T15:24:31.622Z
+modified: 2026-12-09T12:42:03.337Z
 tags:
   - LAN100
   - presentation
-publish: true
 ---
 
 # Presentation Script: My Future Goals
@@ -10,28 +12,27 @@ publish: true
 A model script for the LAN 100 oral presentation, built from your own slide points. It follows the structure in [[01 - Oral Presentation Guide|Oral Presentation Guide]] and goes with [[02 - My Future Goals.pptx|My Future Goals.pptx]].
 
 > [!warning] Use it to practise, not to read
-> The rubric rewards **explaining, not reading** (_Delivery & Communication_ and _Spoken Language_). Memorising this word for word sounds read even if you never look at it. Read the script a few times to find good phrases, then rehearse **from the cue cards** (below) and let the wording change each time.
+> The rubric rewards **explaining, not reading** (*Delivery & Communication* and *Spoken Language*). Memorising this word for word sounds read even if you never look at it. Read the script a few times to find good phrases, then rehearse **from the cue cards** (below) and let the wording change each time.
 
 ---
 
 ## Timing at a Glance
 
-At a normal pace (~130 words per minute), the script runs about **4:50**, inside the 4–5 minute window. Nerves usually make people speak faster, so in class it will probably come out closer to 4:30.
+At a normal pace (\~130 words per minute), the script runs about **4:50**, inside the 4–5 minute window. Nerves usually make people speak faster, so in class it will probably come out closer to 4:30.
 
 | Part | Slides | Words | Time |
 |---|---|---|---|
-| Introduction | 1–2 | ~65 | ~30 s |
-| Academic goal | 3 | ~125 | ~55 s |
-| Career goal | 4 | ~150 | ~70 s |
-| Web app goal | 5 | ~120 | ~55 s |
-| Free Choice: China | 6 | ~115 | ~55 s |
-| Conclusion | 7 | ~50 | ~25 s |
-| **Total** | | **~630** | **~4:50** |
+| Introduction | 1–2 | \~65 | \~30 s |
+| Academic goal | 3 | \~125 | \~55 s |
+| Career goal | 4 | \~150 | \~70 s |
+| Web app goal | 5 | \~120 | \~55 s |
+| Free Choice: China | 6 | \~115 | \~55 s |
+| Conclusion | 7 | \~50 | \~25 s |
+| **Total** | | **\~630** | **\~4:50** |
 
 > [!tip] Running long or short?
->
 > - **Over 5:00:** cut the second sentence of each "why" explanation (the Career goal is the longest, so start there). Never cut the researched fact.
-> - **Under 4:00:** you're probably rushing. Pause after each goal, and add the optional example sentences marked _(optional)_.
+> - **Under 4:00:** you're probably rushing. Pause after each goal, and add the optional example sentences marked *(optional)*.
 
 ---
 
@@ -63,7 +64,7 @@ The good news is that the industry here is growing. According to Eurostat, the n
 
 ### Goal 3: Hobby / Interest, Web App (slide 5)
 
-My third goal is connected to the previous one. In my free time, I want to build a web application that solves a real problem. _(optional: For example, a simple tool that helps students keep track of their deadlines.)_
+My third goal is connected to the previous one. In my free time, I want to build a web application that solves a real problem. *(optional: For example, a simple tool that helps students keep track of their deadlines.)*
 
 First, it would be a real project to show employers, which says much more than a list of courses. Second, building it will teach me things that a course doesn't.
 
@@ -92,7 +93,7 @@ To sum up, my four goals are connected. A good GPA and my own projects should he
 
 ## Cue Cards
 
-These are what you actually rehearse from, and what you can hold during the presentation (_"prompt cards only if needed"_).
+These are what you actually rehearse from, and what you can hold during the presentation (*"prompt cards only if needed"*).
 
 ![[2026-2027/1st Semester/LAN100/99 - Drawings/Presentation Script - Cue Cards.png|800]]
 
@@ -106,29 +107,28 @@ What's on each slide (from your PowerPoint) and what you add out loud:
 
 | Slide says | You add out loud |
 |---|---|
-| _Graduate with a GPA of 8.5 or higher_ | "out of 10" |
-| _It can potentially open doors to a master's degree_ | "later on" |
-| _Further deepens my knowledge in the field_ | _why_: aiming high = understanding, not just passing |
-| _Consistent studying and early planning_ | what it means: a little every week, not everything the week before exams |
-| _I love having to deal with complex problems_ | what that feels like: finding out _why_ something doesn't work |
-| _I don't plan to leave Cyprus in the near future_ | so: build my career **here** |
-| _Try to get an internship before I graduate_ | _why_: real work experience |
-| _Build a decent portfolio_ | _why_: to show employers what I can do |
-| _A real project to show employers_ | compared with: just a list of courses |
-| _Learn as I attempt to create it_ | a real project teaches what a course doesn't |
-| _Learn the necessary tools · Start small, expand later_ | "finish a simple version rather than never finish a huge one" |
+| *Graduate with a GPA of 8.5 or higher* | "out of 10" |
+| *It can potentially open doors to a master's degree* | "later on" |
+| *Further deepens my knowledge in the field* | *why*: aiming high = understanding, not just passing |
+| *Consistent studying and early planning* | what it means: a little every week, not everything the week before exams |
+| *I love having to deal with complex problems* | what that feels like: finding out *why* something doesn't work |
+| *I don't plan to leave Cyprus in the near future* | so: build my career **here** |
+| *Try to get an internship before I graduate* | *why*: real work experience |
+| *Build a decent portfolio* | *why*: to show employers what I can do |
+| *A real project to show employers* | compared with: just a list of courses |
+| *Learn as I attempt to create it* | a real project teaches what a course doesn't |
+| *Learn the necessary tools · Start small, expand later* | "finish a simple version rather than never finish a huge one" |
 | Research box | **paraphrase + name the source**: "According to …" |
 
 > [!warning] Two slide-text tweaks worth making
->
 > - **Free Choice slide:** the PowerPoint I generated still says **Japan** (goal, bullets, Kyoto fact, notes) and has the Kyoto reference. Switch it to China and the Great Wall. The UNESCO entry is in [[#References for the Script]].
-> - **"Further deepens my knowledge in the field":** "further" + "deepens" says the same thing twice. _"Deepens my knowledge of my field"_ is cleaner.
+> - **"Further deepens my knowledge in the field":** "further" + "deepens" says the same thing twice. *"Deepens my knowledge of my field"* is cleaner.
 
 ---
 
 ## Language Used (B2 points)
 
-The script deliberately mixes structures, which helps the _Spoken Language_ mark:
+The script deliberately mixes structures, which helps the *Spoken Language* mark:
 
 | Structure | Where in the script |
 |---|---|
@@ -147,48 +147,47 @@ The script deliberately mixes structures, which helps the _Spoken Language_ mark
 
 | Word | Say | Common mistake |
 |---|---|---|
-| **Edinburgh** | _ED-in-bur-uh_ | "Edin-**burg**" (the _-gh_ is not a _g_ sound) |
-| **Eurostat** | _YOO-roh-stat_ | "Ev-ro-stat" |
-| **GPA** | _jee-pee-AY_ | — |
-| **specialists** | _SPESH-uh-lists_ | stressing the _-a-_ |
-| **portfolio** | _port-FOH-lee-oh_ | "PORT-folio" |
-| **genuinely** | _JEN-yoo-in-lee_ | "jen-WINE-ly" |
-| **Mandarin** | _MAN-duh-rin_ | — |
-| **kilometres** | _KIL-uh-mee-terz_ or _ki-LOM-i-terz_ (both fine) | — |
-| **century** | _SEN-chuh-ree_ | "sen-TU-ree" |
+| **Edinburgh** | *ED-in-bur-uh* | "Edin-**burg**" (the *-gh* is not a *g* sound) |
+| **Eurostat** | *YOO-roh-stat* | "Ev-ro-stat" |
+| **GPA** | *jee-pee-AY* | — |
+| **specialists** | *SPESH-uh-lists* | stressing the *-a-* |
+| **portfolio** | *port-FOH-lee-oh* | "PORT-folio" |
+| **genuinely** | *JEN-yoo-in-lee* | "jen-WINE-ly" |
+| **Mandarin** | *MAN-duh-rin* | — |
+| **kilometres** | *KIL-uh-mee-terz* or *ki-LOM-i-terz* (both fine) | — |
+| **century** | *SEN-chuh-ree* | "sen-TU-ree" |
 
 ---
 
 ## Possible Questions (and how to answer)
 
-The rubric says the grade comes from _"what the student can explain live in class"_. Be ready for these:
+The rubric says the grade comes from *"what the student can explain live in class"*. Be ready for these:
 
 > [!example]- "Is 8.5 realistic for you?"
-> _"It's ambitious, but I think it's realistic if I'm consistent from the first year. Even if I end up a little below it, aiming high will still help me."_
+> *"It's ambitious, but I think it's realistic if I'm consistent from the first year. Even if I end up a little below it, aiming high will still help me."*
 
 > [!example]- "Why not work abroad, where salaries are higher?"
-> _"Salaries can be higher abroad, but living costs are higher too, and my family is here. Also, the tech sector in Cyprus is growing quickly, as the Eurostat data shows, so I don't feel I have to leave."_
+> *"Salaries can be higher abroad, but living costs are higher too, and my family is here. Also, the tech sector in Cyprus is growing quickly, as the Eurostat data shows, so I don't feel I have to leave."*
 
 > [!example]- "What problem will your web app solve?"
-> Have one concrete answer ready, e.g. _"A tool that helps students track deadlines from all their courses in one place."_ A vague answer here weakens the whole goal.
+> Have one concrete answer ready, e.g. *"A tool that helps students track deadlines from all their courses in one place."* A vague answer here weakens the whole goal.
 
 > [!example]- "Where exactly did you find the Edinburgh number?"
-> _"On the University of Edinburgh's admissions page for students from Cyprus. They compare the Cypriot 10-point scale to UK degree classes: 8.5 for a first-class degree and 7.5 for a 2:1."_
+> *"On the University of Edinburgh's admissions page for students from Cyprus. They compare the Cypriot 10-point scale to UK degree classes: 8.5 for a first-class degree and 7.5 for a 2:1."*
 
 > [!example]- "Why is JavaScript important for your goal?"
-> _"JavaScript runs in every web browser, so it's the main language for the interactive part of a web app. That's why so many developers use it."_
+> *"JavaScript runs in every web browser, so it's the main language for the interactive part of a web app. That's why so many developers use it."*
 
 > [!example]- "Why the Great Wall first?"
-> _"It's the most famous symbol of Chinese history, and it was built over almost two thousand years, so it connects to what interests me most about China."_
+> *"It's the most famous symbol of Chinese history, and it was built over almost two thousand years, so it connects to what interests me most about China."*
 
 ---
 
 ## Common Mistakes When Using a Script
 
 > [!warning] Common mistakes
->
 > - **Memorising it word for word.** One forgotten word and the whole section collapses. Remember the **ideas** (cue cards), not the sentences.
-> - **Reading the source sentence aloud.** Always paraphrase: _"According to Eurostat, …"_ plus your own words.
+> - **Reading the source sentence aloud.** Always paraphrase: *"According to Eurostat, …"* plus your own words.
 > - **Saying the citation brackets aloud** ("open bracket, Eurostat, 2026"). Just name the source naturally; the slide shows the citation.
 > - **Rushing the numbers.** Slow down on **8.5**, **10%**, **66%** and **20,000 km**: they're your evidence.
 > - **No pause between goals.** A one-second pause plus "Moving on to…" tells the audience a new section has started.
@@ -200,10 +199,10 @@ The rubric says the grade comes from _"what the student can explain live in clas
 
 APA 7 entries for the four facts (alphabetical, as on the References slide):
 
-- Eurostat. (2026). _ICT specialists in employment_. Statistics Explained. https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT\_specialists\_in\_employment
-- Stack Overflow. (2025). _2025 Stack Overflow Developer Survey: Technology_. https://survey.stackoverflow.co/2025/technology
-- UNESCO World Heritage Centre. (n.d.). _The Great Wall_. https://whc.unesco.org/en/list/438
-- University of Edinburgh. (n.d.). _Cyprus_. https://study.ed.ac.uk/programmes/regions/cyprus
+- Eurostat. (2026). *ICT specialists in employment*. Statistics Explained. https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment
+- Stack Overflow. (2025). *2025 Stack Overflow Developer Survey: Technology*. https://survey.stackoverflow.co/2025/technology
+- UNESCO World Heritage Centre. (n.d.). *The Great Wall*. https://whc.unesco.org/en/list/438
+- University of Edinburgh. (n.d.). *Cyprus*. https://study.ed.ac.uk/programmes/regions/cyprus
 
 In-text citations on the slides: (University of Edinburgh, n.d.) · (Eurostat, 2026) · (Stack Overflow, 2025) · (UNESCO World Heritage Centre, n.d.)
 
@@ -213,7 +212,6 @@ In-text citations on the slides: (University of Edinburgh, n.d.) · (Eurostat, 2
 ---
 
 ## Related
-
 - [[01 - Oral Presentation Guide|Oral Presentation Guide]]: task, rubric, APA, delivery
 - [[02 - My Future Goals.pptx|My Future Goals.pptx]]: the slides
 - [[1. LAN_100_Future_Goals_Oral_Presentation_Slide_Deck.pptx|Professor's slide deck]]

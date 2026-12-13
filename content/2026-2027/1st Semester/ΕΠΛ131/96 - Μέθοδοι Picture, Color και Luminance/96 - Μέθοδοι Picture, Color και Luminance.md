@@ -32,7 +32,6 @@ modified: 2026-12-10T19:07:19.073Z
 | `boolean equals(Object o)` | | `void save(String filename)` |
 
 > [!warning] Τα λάθη κλήσης που κόβουν μονάδες
->
 > - `c.lum()` ✗ → η `lum` είναι **στατική** μέθοδος της `Luminance` και παίρνει το χρώμα ως όρισμα: `Luminance.lum(c)`.
 > - `pic.width` ✗ → `error: width has private access in Picture`. Είναι μέθοδος: `pic.width()`.
 > - `c.setRed(5)` ✗ → `cannot find symbol`. Η `Color` **δεν έχει** μεταλλάκτες.

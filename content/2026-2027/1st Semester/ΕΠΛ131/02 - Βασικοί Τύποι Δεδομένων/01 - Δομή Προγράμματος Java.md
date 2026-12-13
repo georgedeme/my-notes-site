@@ -1,5 +1,7 @@
 ---
 publish: true
+created: 2026-09-26T00:16:49.883Z
+modified: 2026-12-10T19:07:18.311Z
 ---
 
 # 01 - Δομή Προγράμματος Java
@@ -18,7 +20,6 @@ public class IntOps {                          // όνομα κλάσης = όν
 ```
 
 > [!note] Κανόνες
->
 > - Ένα αρχείο `X.java` περιέχει την `public class X` – **ίδιο όνομα, ίδια κεφαλαία/μικρά**.
 > - Η εκτέλεση ξεκινά πάντα από την `public static void main(String[] args)`.
 > - Η Java είναι **case-sensitive**: `System` ≠ `system`, `Main` ≠ `main`.
@@ -32,7 +33,6 @@ public class IntOps {                          // όνομα κλάσης = όν
 | Εκτέλεση | `java IntOps 1234 99` | Η JVM τρέχει τη `main`· τα `1234`, `99` γίνονται `args[0]`, `args[1]` |
 
 > [!warning] Συχνά λάθη εκτέλεσης
->
 > - `java IntOps.class` ✗ → γράφεις **το όνομα της κλάσης**, όχι του αρχείου.
 > - Άλλαξες τον κώδικα αλλά δεν ξανάτρεξες `javac` → τρέχει η **παλιά** έκδοση.
 > - **Ελληνικά σε Windows:** αν το αρχείο έχει ελληνικά (σε σχόλια, strings ή ονόματα μεταβλητών), το `javac` στα Windows μπορεί να βγάλει `unmappable character for encoding windows-1252`. Λύση: `javac -encoding UTF-8 IntOps.java`.
@@ -68,14 +68,13 @@ public class IntOps {                          // όνομα κλάσης = όν
 |---|---|---|---|
 | `%d` | ακέραιος | `printf("%d", 42)` | `42` |
 | `%5d` | ακέραιος σε πλάτος 5 (δεξιά στοίχιση) | `printf("%5d", 42)` | `   42` |
-| `%-5d` | πλάτος 5, αριστερή στοίχιση | <code>printf("%-5d|", 42)</code> | <code>42   |</code> |
+| `%-5d` | πλάτος 5, αριστερή στοίχιση | <code>printf("%-5d&#124;", 42)</code> | <code>42   &#124;</code> |
 | `%f` / `%.2f` | πραγματικός (2 δεκαδικά) | `printf("%.2f", 3.14159)` | `3.14` |
 | `%c` | χαρακτήρας | `printf("%c", 'x')` | `x` |
 | `%s` | String | `printf("%s", "hi")` | `hi` |
 | `%n` ή `\n` | αλλαγή γραμμής | | |
 
 > [!warning] Παγίδες `printf`
->
 > - `printf("%d", 3.5)` → **runtime** `IllegalFormatConversionException` (το `%d` θέλει ακέραιο).
 > - `printf("%.2f", 3)` → ίδιο πρόβλημα (το `3` είναι `int`). Γράψε `3.0`.
 
@@ -113,7 +112,6 @@ String line = in.nextLine();              // ολόκληρη γραμμή
 ## 7. Ονόματα (identifiers)
 
 > [!note] Κανόνες
->
 > - Γράμματα, ψηφία, `_`, `$` · **δεν** ξεκινούν με ψηφίο · όχι δεσμευμένες λέξεις (`int`, `class`, `for`, `true`…).
 > - ✓ `count`, `x_big`, `START_CHAR`, `$tmp` · ✗ `2x`, `my-var`, `class`, `is prime`
 
@@ -137,7 +135,6 @@ String line = in.nextLine();              // ολόκληρη γραμμή
 ## Συχνά Λάθη
 
 > [!warning] Συχνά Λάθη
->
 > - `public class Main` σε αρχείο `IntOps.java` → compile error.
 > - `System.out.printLn` / `printnl` → compile error (typo – υπάρχει και στις διαφάνειες III-31, III-46!).
 > - Ξεχνάς το `import java.util.Scanner;`.

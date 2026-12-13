@@ -1,5 +1,7 @@
 ---
 publish: true
+created: 2026-10-14T18:13:58.492Z
+modified: 2026-12-10T19:07:18.623Z
 ---
 
 # 03 - Standard Είσοδος και Επεξεργασία Αρχείων
@@ -9,7 +11,6 @@ publish: true
 ## 1. Standard Είσοδος και Έξοδος (VI-16)
 
 > [!note] Οι δύο βιβλιοθήκες
->
 > - **Standard είσοδος:** παρέχεται η βιβλιοθήκη **`StdIn`**.
 > - **Standard έξοδος:** παρέχεται η βιβλιοθήκη **`StdOut`** (**ταυτόσημη** με τη βιβλιοθήκη `System.out`).
 > - Όλες οι μέθοδοί τους είναι **στατικές μέθοδοι** (`public static`): καλούνται με το όνομα της κλάσης, `StdIn.readLine()`, **όχι** πάνω σε κάποιο αντικείμενο.
@@ -37,7 +38,6 @@ publish: true
 > Είναι από το booksite του βιβλίου (Sedgewick & Wayne). Για να κάνει compile ένα πρόγραμμα που τις χρησιμοποιεί, πρέπει το `StdIn.java`/`StdOut.java` (ή το `stdlib.jar`) να βρίσκεται στον ίδιο φάκελο ή στο classpath· αλλιώς `error: cannot find symbol … StdIn`. Η εναλλακτική της «σκέτης» Java είναι ο `Scanner` ([[01 - Δομή Προγράμματος Java|II – 01]]).
 
 > [!important] Τι ακριβώς διαβάζει κάθε μέθοδος
->
 > - **`readString()`**: προσπερνά κενούς χαρακτήρες (κενά, tab, αλλαγές γραμμής) και επιστρέφει την επόμενη ακολουθία από **μη** κενούς χαρακτήρες. `"x,y"` είναι **μία** λέξη.
 > - **`readLine()`**: επιστρέφει ό,τι απομένει **στην τρέχουσα γραμμή**, **χωρίς** το `'\n'`. Κρατά τα κενά στην αρχή (στοίχιση).
 > - **`readAll()`**: όλο το υπόλοιπο κείμενο σε ένα `String`, **μαζί** με τις αλλαγές γραμμής.
@@ -45,18 +45,15 @@ publish: true
 
 > [!warning] Παγίδα: `readInt()` και μετά `readLine()`
 > Με είσοδο
->
 > ```
 > 5
 > hello
 > ```
->
 > ```java
 > int n = StdIn.readInt();       // 5
 > String s = StdIn.readLine();   // ""  (!) – το υπόλοιπο της ΙΔΙΑΣ γραμμής μετά το 5
 > String t = StdIn.readLine();   // "hello"
 > ```
->
 > Η `readInt` σταματά **μετά** το `5` και αφήνει το `'\n'`. Λύση: ένα «άδειο» `StdIn.readLine();` για να τελειώσει η γραμμή, ή χρήση `readString()` αν ζητάς μία λέξη.
 
 ## 2. Ανακατεύθυνση εισόδου/εξόδου
@@ -68,7 +65,7 @@ publish: true
 | `java CountLines` | πληκτρολόγιο (τέλος: Ctrl+D ή Ctrl+Z, Enter) | οθόνη |
 | `java CountLines < CountLines.java` | το αρχείο | οθόνη |
 | `java CountLines < in.txt > out.txt` | `in.txt` | το αρχείο `out.txt` (σβήνει ό,τι είχε) |
-| <code>java A | java B</code> | `B`: η έξοδος του `A` | οθόνη |
+| <code>java A &#124; java B</code> | `B`: η έξοδος του `A` | οθόνη |
 | `java GeneFind ATG TAG < genome.txt` | το αρχείο | οθόνη · **`args`** = `{"ATG", "TAG"}` |
 
 > [!tip] Ορίσματα γραμμής εντολής ≠ standard είσοδος
@@ -79,7 +76,6 @@ publish: true
 ### Είναι το string παλινδρομικό;
 
 **Ψευδοκώδικας**
-
 ```
 isPalindrome(s):
     N ← μήκος του s
@@ -130,12 +126,10 @@ String extension = s.substring(dot + 1, s.length());
 | (κανένα όρισμα) | ✗ `ArrayIndexOutOfBoundsException` στο `args[0]` | |
 
 > [!tip] Πιο ανθεκτική εκδοχή
->
 > ```java
 > int dot = s.lastIndexOf('.');            // η ΤΕΛΕΥΤΑΙΑ τελεία: "gz"
 > if (dot == -1) { base = s; extension = ""; }
 > ```
->
 > Το `s.substring(dot + 1, s.length())` είναι ίδιο με το `s.substring(dot + 1)`.
 
 ### Γραμμές που περιέχουν ένα string (σαν το `grep`)
@@ -180,7 +174,6 @@ public class CountLines {
 
 }
 ```
-
 ```
 $ java CountLines < CountLines.java
 Number of lines = 12
@@ -215,7 +208,6 @@ public class CountWords {
 
 }
 ```
-
 ```
 $ java CountWords < CountLines.java
 Number of words = 27
@@ -234,7 +226,6 @@ Number of words = 27
 Δεν γίνεται να τρέξουμε πρώτα το ένα και μετά το άλλο στην ίδια είσοδο: η είσοδος **καταναλώνεται** καθώς διαβάζεται. Άρα διαβάζουμε **γραμμές** και μετράμε τις λέξεις κάθε γραμμής **χαρακτήρα προς χαρακτήρα**.
 
 **Ψευδοκώδικας**
-
 ```
 lineCount ← 0, wordCount ← 0
 όσο υπάρχει είσοδος:
@@ -281,7 +272,6 @@ public class CountWordsLines {
 > Κάθε λέξη έχει ακριβώς ένα τέλος: είτε έναν κενό χαρακτήρα αμέσως μετά, είτε το τέλος της γραμμής. Το `beg` είναι μια **σημαία κατάστασης** (μέσα/έξω από λέξη) και ο αριθμός λέξεων αυξάνεται μόνο στη μετάβαση «μέσα → έξω».
 
 > [!warning] Παγίδες του κώδικα
->
 > - Χωρίς το τελικό `if (beg) wordCount++;` χάνεται η **τελευταία** λέξη κάθε γραμμής που δεν τελειώνει με κενό (δηλαδή σχεδόν όλων).
 > - Το `boolean beg = false;` πρέπει να είναι **μέσα** στον `while`: κάθε γραμμή ξεκινά «έξω από λέξη».
 > - Ο έλεγχος `c == '\n'` στη `white_space` δεν χρειάζεται ποτέ: η `readLine()` αφαιρεί το `'\n'`. Δεν βλάπτει όμως.
@@ -301,7 +291,6 @@ public class CountWordsLines {
 ## Συχνά Λάθη
 
 > [!warning] Συχνά Λάθη
->
 > - `StdIn` χωρίς το `StdIn.java` στον φάκελο → `cannot find symbol`.
 > - `readInt()` και μετά `readLine()` → κενό string.
 > - Σύγχυση `readString()` (λέξη) με `readLine()` (γραμμή).

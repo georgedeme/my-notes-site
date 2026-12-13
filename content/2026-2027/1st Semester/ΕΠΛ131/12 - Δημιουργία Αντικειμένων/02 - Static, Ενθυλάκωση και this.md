@@ -104,7 +104,6 @@ public class Hello {
 ```
 
 > [!tip] ➕ Πώς διορθώνεται (2 τρόποι)
->
 > 1. Κάνεις το πεδίο `static`: `private static String message = "Hello, World";` (αν ανήκει στην κλάση).
 > 2. Δημιουργείς πρώτα **αντικείμενο** μέσα στη `main` και αναφέρεσαι μέσω αυτού:
 >    ```java
@@ -128,7 +127,8 @@ public class Hello {
 
 ## 5. Πρόσβαση σε `private` πεδία άλλου αντικειμένου (XII-39)
 
-> [!important] Κρίσιμος κανόνας Java (XII-39) <span class="hl-yellow">Το `private` ισχύει σε επίπεδο **κλάσης**, όχι σε επίπεδο μεμονωμένου αντικειμένου!</span>
+> [!important] Κρίσιμος κανόνας Java (XII-39)
+> <span class="hl-yellow">Το `private` ισχύει σε επίπεδο **κλάσης**, όχι σε επίπεδο μεμονωμένου αντικειμένου!</span>
 > Οποιοδήποτε αντικείμενο (μέθοδος/κατασκευαστής) της **ίδιας κλάσης** μπορεί να διαβάσει **και να τροποποιήσει** τα `private` πεδία ενός άλλου αντικειμένου της ίδιας κλάσης.
 
 ```java
@@ -144,7 +144,6 @@ public class Fraction {
 ```
 
 Το ίδιο βλέπουμε και:
-
 - στον copy constructor `DeckObj(DeckObj d)` → `d.deck.length`, `d.deck[i]` (XII-5),
 - στη `DeckObj.equals(DeckObj d)` → `d.deck[i]` (XII-6),
 - στη `Ball.collisionMove(Ball[] bs, int n)` → `bs[i].rx`, `bs[i].ry` (XII-68).
@@ -175,7 +174,6 @@ public Fraction multiply(Fraction other) {
 ## Συχνά Λάθη
 
 > [!warning] Συχνά Λάθη
->
 > - Κλήση non-static μεθόδου ή πεδίου απευθείας από τη `main` χωρίς να έχει δημιουργηθεί αντικείμενο με `new`.
 > - Να νομίζεις ότι `other.num` απαγορεύεται επειδή το `num` είναι `private`: μέσα στην κλάση `Fraction` **επιτρέπεται**! Απαγορεύεται μόνο έξω από την κλάση `Fraction`.
 > - **Shadowing bug**: `public Point(int x) { x = x; }` αναθέτει την παράμετρο στον εαυτό της και αφήνει το πεδίο `this.x` στην τιμή `0`!

@@ -71,13 +71,12 @@ public class DeckObj { // Αντικείμενο Τράπουλα
 | **`toString()`** | Χρησιμοποιεί βρόχο `for-each` (`for (String s : deck)`) και επιστρέφει μία συμβολοσειρά με όλα τα φύλλα (ένα ανά γραμμή). |
 
 > [!warning] ➕ Παγίδες στη `DeckObj.equals(DeckObj d)`
->
 > 1. Αν κληθεί `d1.equals(null)`, η πρόσβαση `d.deck[i]` θα ρίξει **`NullPointerException`** (σε πλήρη κώδικα ελέγχουμε πρώτα `if (d == null) return false;`).
 > 2. Επειδή η παράμετρος είναι τύπου **`DeckObj`** και όχι **`Object`**, η μέθοδος αυτή κάνει **overload** (όχι override) της `Object.equals(Object)`. Για κλήση `d1.equals(d2)` (με `DeckObj d1, d2`) δουλεύει όπως αναμένεται, αλλά αν το `d2` έχει στατικό τύπο `Object`, θα κληθεί η προεπιλεγμένη `Object.equals` (που συγκρίνει διευθύνσεις με `==`).
 
 ## 2. Αντικείμενο `GLife` — Παιχνίδι της Ζωής (XII-7 … XII-10)
 
-Υλοποίηση του _Conway's Game of Life_ σε πλέγμα `size × size`. Έχει **δύο ιδιωτικά πεδία** (έναν 2D `boolean[][]` για την κατάσταση των κελιών και έναν 2D `int[][]` για το πλήθος ζωντανών γειτόνων) και **δύο `private` βοηθητικές μεθόδους**:
+Υλοποίηση του *Conway's Game of Life* σε πλέγμα `size × size`. Έχει **δύο ιδιωτικά πεδία** (έναν 2D `boolean[][]` για την κατάσταση των κελιών και έναν 2D `int[][]` για το πλήθος ζωντανών γειτόνων) και **δύο `private` βοηθητικές μεθόδους**:
 
 ```java
 public class GLife {
@@ -161,7 +160,6 @@ public class GLife {
 | **`public static main`** | `TicTacToe ttt = new TicTacToe(); ttt.game();` (XII-17) |
 
 > [!example]- Πλήρης κώδικας και κρίσιμα σημεία της `TicTacToe` (XII-12 … XII-17)
->
 > ```java
 > // XII-12: Αλυσίδωση κατασκευαστών με this(3)
 > public TicTacToe() {
@@ -183,7 +181,6 @@ public class GLife {
 > ```
 >
 > Στη `checkWin()` (XII-15) ελέγχονται διαδοχικά (με `if (!hasWinner)` για αποφυγή περιττής δουλειάς):
->
 > 1. όλες οι **γραμμές** (`for (char[] row : grid)`),
 > 2. όλες οι **στήλες** (με `copy_col(col, i)`),
 > 3. η **κύρια διαγώνιος** (`grid[i][i]`, με `copy_diag1`),
@@ -192,14 +189,12 @@ public class GLife {
 > Για κάθε μία ελέγχεται `same_elem(...) && ...[0] != 'E'` (ώστε να μη θεωρηθεί νίκη μια κενή γραμμή από `'E'`!).
 
 > [!warning] ⚠️ Σημειώσεις για τη `TicTacToe` (XII-13, XII-14)
->
 > - **XII-13**: στη `turnPlayer()` η γραμμή `if (player == 'O’)` έχει τυπογραφικό δεξί απόστροφο `’` αντί για απλό `'`.
 > - **XII-14**: στη `play()` η γραμμή `else System.out.println(this + "\n\nNext to play is " + Player);` γράφει **`Player`** με κεφαλαίο `P` αντί για **`player`** → **σφάλμα μεταγλώττισης** (`cannot find symbol: variable Player`), επειδή η Java είναι case-sensitive!
 
 ## Συχνά Λάθη
 
 > [!warning] Συχνά Λάθη
->
 > - Στον copy constructor της `DeckObj`: `deck = d.deck;` αντί για δημιουργία νέου πίνακα → aliasing!
 > - Στην `evolve()` της `GLife`: ενημέρωση του `cells[i][j]` επιτόπου χωρίς νέο πίνακα `ncells` → οι επόμενοι γείτονες θα διάβαζαν τη νέα γενιά αντί για την παλιά.
 > - Στην `checkWin()` της `TicTacToe`: ξέχασμα του `row[0] != 'E'` → από τον πρώτο γύρο όποια γραμμή είναι όλη `'E'` θα φαινόταν «νικητήρια».
